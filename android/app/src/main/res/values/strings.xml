@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="dim_notification_channel_name">Screen dimmer</string>
+    <string name="dim_notification_title">Dim It</string>
+    <string name="dim_notification_text">Screen dimming is active</string>
+</resources>
